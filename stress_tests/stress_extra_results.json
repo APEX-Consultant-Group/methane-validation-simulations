@@ -1,0 +1,25 @@
+{
+ "across_basins_top5_share_p5_p50_p95": [
+  0.433,
+  0.478,
+  0.531
+ ],
+ "across_basins_detect_only_missed_share_12_surveys": [
+  0.205,
+  0.274,
+  0.336
+ ],
+ "across_basins_weighted_12_surveys": [
+  0.943,
+  0.997,
+  1.06
+ ],
+ "coverage_sumsq_var_sigma1.6": {
+  "coverage": 0.946,
+  "median_halfwidth": 0.232
+ },
+ "coverage_sumsq_var_sigma2.0": {
+  "coverage": 0.899,
+  "median_halfwidth": 0.32
+ }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Detection Limits and Sample Size: Simulation Studies for Methane Measurement and Model Validation"
+authors:
+  - family-names: Barnett
+    given-names: Jenn
+    affiliation: "APEX Consultant Group"
+date-released: 2026-12-15
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/APEX-Consultant-Group/methane-validation-simulations"
+keywords:
+  - methane
+  - measurement-informed inventory
+  - probability of detection
+  - Horvitz-Thompson estimator
+  - Colorado Regulation 7
+  - model validation
+  - sample size and power
+  - cluster-robust inference
+  - Monte Carlo simulation
