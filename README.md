@@ -2,7 +2,7 @@
 
 **Two simulation studies from APEX Consultant Group**
 
-<!-- DOI badge goes here after the Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217958.svg)](https://doi.org/10.5281/zenodo.25217958)
 
 Two questions sit under any number someone has to stand behind:
 
@@ -93,7 +93,7 @@ It runs in about 30 seconds. Seeds are fixed, so a run reproduces `output/sim_re
 
 ## Citation
 
-Barnett, J. (2026). *Detection limits and sample size: Simulation studies for methane measurement and model validation*. APEX Consultant Group. Zenodo. DOI to be added.
+Barnett, J. (2026). *Detection limits and sample size: Simulation studies for methane measurement and model validation*. APEX Consultant Group. Zenodo. https://doi.org/10.5281/zenodo.25217958
 
 ## AI use
 
